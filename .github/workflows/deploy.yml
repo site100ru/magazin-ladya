@@ -22,7 +22,8 @@ jobs:
                       # git clone https://github.com/site100ru/magazin-ladya.git .
 
                       # Клонируем репозиторий в папку
-                      git pull
+                      # git pull
 
                       # Если кто то изменил файлы на сервере минуя GitHub, перезаписываем версию на сервере из GitHub
-                      # git reset --hard origin/main
+                      git fetch origin main
+                      git reset --hard origin/main
