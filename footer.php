@@ -564,7 +564,8 @@
     }
 </script>
 <!-- /Callback button JS -->
-	<!-- <?php include get_template_directory() . "/inc/snowflake/snowflake.php"; ?> -->
+	<!-- New Year -->
+	<?php include get_stylesheet_directory() . "/inc/snowflake/snowflake.php"; ?>
 
     <script>
         prilipalo();

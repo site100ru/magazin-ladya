@@ -111,7 +111,8 @@ if (isset($_SESSION["win"])) {
 		<!-- Menu 2 -->
 		<nav id="top-menu-2" class="navbar navbar-expand-xl navbar-dark py-3">
 			<div class="container">
-                <a class="navbar-brand" href="/">
+                <!-- New Year Navbar -->
+                <a class="navbar-brand custom-logo-link new-year" href="/">
                     <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/ico/logo.png" id="navbar-brand-img" class="custom-logo" alt="Логотип в шапке" decoding="async" />
                 </a>
 
